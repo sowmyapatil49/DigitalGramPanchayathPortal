@@ -1,0 +1,6 @@
+{
+  "name": "Digital Gram Panchayat Portal",
+  "description": "Official community portal connecting citizens with Gram Panchayat services, certificate applications, grievance redressal, government schemes, and village notices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
